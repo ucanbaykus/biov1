@@ -1,0 +1,52 @@
+{
+    "server": {
+        "id": "1330502381032702074",
+        "invite": "https://discord.gg/",
+        "name": "UCANBAYİ",
+        "description": "Premium topluluk deneyimi. Sınırların ötesinde dijital bir yaşam alanına hoş geldiniz."
+    },
+    "theme": {
+        "banner_url": "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=1200&q=100",
+        "logo_url": "https://www.ucanbayi.com.tr/ucanbayi.png",
+        "background_url": "https://images.unsplash.com/photo-1576158113928-4c240eaaf360?w=1920&q=100",
+        "primary_color": "#ff003c",
+        "secondary_color": "#b3002a"
+    },
+    "buttons": [
+        {
+            "icon": "fa-brands fa-discord",
+            "title": "Sunucumuza Katıl",
+            "url": "https://discord.gg/",
+            "subtext": "Anında erişim sağlayın",
+            "highlight": true
+        },
+        {
+            "icon": "fa-solid fa-store",
+            "title": "Dijital Mağaza",
+            "url": "https://shop.domain.com",
+            "subtext": "Premium ürünleri incele",
+            "highlight": true
+        },
+        {
+            "icon": "fa-solid fa-headset",
+            "title": "Destek Merkezi",
+            "url": "https://domain.com/support",
+            "subtext": "7/24 Teknik destek",
+            "highlight": true
+        }
+    ],
+    "socials": [
+        {
+            "icon": "fa-brands fa-instagram",
+            "url": "https://instagram.com/"
+        },
+        {
+            "icon": "fa-brands fa-github",
+            "url": "https://github.com/"
+        },
+        {
+            "icon": "fa-brands fa-youtube",
+            "url": "https://youtube.com/"
+        }
+    ]
+}
